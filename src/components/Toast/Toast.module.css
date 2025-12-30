@@ -1,0 +1,45 @@
+.toast {
+    position: fixed;
+    bottom: 1rem;
+    right: 1rem;
+    min-width: 250px;
+    padding: 0.75rem 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    color: white;
+    font-weight: 500;
+    animation: slideIn 0.3s ease;
+    z-index: 10000;
+}
+
+.icon {
+    margin-right: 0.5rem;
+    display: flex;
+}
+
+.message {
+    flex: 1;
+}
+
+.closeButton {
+    background: transparent;
+    border: none;
+    color: inherit;
+    cursor: pointer;
+    margin-left: 0.5rem;
+    font-size: 0.9rem;
+    display: flex;
+}
+
+.success { background-color: #4caf50; }
+.error { background-color: #f44336; }
+.info { background-color: #2196f3; }
+.warning { background-color: #ff9800; }
+
+@keyframes slideIn {
+    from { transform: translateX(100%); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+}

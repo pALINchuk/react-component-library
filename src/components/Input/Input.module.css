@@ -1,0 +1,40 @@
+.inputWrapper {
+    display: flex;
+    align-items: center;
+    border: 1px solid rgba(128, 128, 128, 0.7);
+    box-shadow: 0 3px 7px rgba(0,0,0,0.1);
+    border-radius: 0.5rem;
+    padding: 0.5rem;
+    width: 100%;
+    max-width: 400px;
+    background-color: #fff;
+}
+
+.inputWrapper:focus-within {
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0,123,255,0.3);
+}
+
+
+.inputField {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+}
+
+.button {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    color: #555;
+    margin-left: 0.25rem;
+}
+
+.button:hover {
+    color: #000;
+}

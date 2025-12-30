@@ -1,0 +1,68 @@
+.sidebar {
+    position: fixed;
+    top: 0;
+    right: -300px;
+    width: 300px;
+    height: 100%;
+    background: #fff;
+    box-shadow: -2px 0 8px rgba(0,0,0,0.1);
+    transition: right 0.3s ease;
+    z-index: 1001;
+    overflow-y: auto;
+}
+
+.sidebar.open {
+    right: 0;
+}
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(159, 159, 159, 0.3);
+    z-index: 1000;
+}
+
+.menuList {
+    list-style: none;
+    padding: 0.5rem 1rem;
+    margin: 0;
+}
+
+.menuItem {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem 0;
+    cursor: pointer;
+    border-bottom: 1px solid #eee;
+}
+
+.subMenu {
+    list-style: none;
+    padding-left: 1rem;
+    margin: 0;
+}
+
+.toggleButton {
+    padding: 0.5rem 1rem;
+    background-color: #b23018;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.toggleButton:hover {
+    background-color: #d63905;
+    transform: translateY(-1px);
+}
+
+.toggleButton:active {
+    background-color: #b23204;
+    transform: translateY(1px);
+}
